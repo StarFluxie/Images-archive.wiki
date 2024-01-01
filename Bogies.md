@@ -12,10 +12,10 @@ The menu includes indicators which bogies are compatible with a given track widt
 Red means that selected bogie or bogies in that category are **NOT** compatible.
 
 ![Green indicator](https://github.com/StarFluxie/Images-archive/assets/140427286/0d659e31-75a6-4a90-b825-92883774dc3e)
-Green means that selected bogie or bogies in that category are compatible.
+Green means that selected bogie or bogies in that category are **compatible**.
 
 ![Yellow indicator](https://github.com/StarFluxie/Images-archive/assets/140427286/ec0e4900-d6ce-44dd-9456-50f758985a54)
-Yellow means that some of the bogies in that category are compatible.
+Yellow means that **some** of the bogies in that category are compatible.
 
 # All gauge track bogies
 
