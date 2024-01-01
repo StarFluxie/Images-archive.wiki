@@ -9,7 +9,7 @@ Under the menu there are indicators what bogies are compatible with which track 
 **N** -> Narrow gauge; **S** -> Standard gauge; **W** -> Wide gauge
 
 ![Red indicator](https://github.com/StarFluxie/Images-archive/assets/140427286/f1a187ad-aa9b-4c21-bf32-198b18319116)
-Red means that selected bogie or bogies in that category are **NOT* compatible.
+Red means that selected bogie or bogies in that category are **NOT** compatible.
 
 ![Green indicator](https://github.com/StarFluxie/Images-archive/assets/140427286/0d659e31-75a6-4a90-b825-92883774dc3e)
 Green means that selected bogie or bogies in that category are compatible.
