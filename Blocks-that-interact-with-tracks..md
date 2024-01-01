@@ -23,3 +23,5 @@ https://github.com/StarFluxie/Images-archive/assets/140427286/b2dfe475-cda3-44ba
 ### **Brass Switch**
 
 ![Brass Switch](https://github.com/StarFluxie/Images-archive/assets/140427286/b182a7b2-0777-4393-8f2f-7e5f65ecdd64)
+
+### **Buffer Stop**
