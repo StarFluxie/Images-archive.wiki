@@ -47,10 +47,10 @@ If switch you are approaching is locked, lock symbol will be light up.
 ***
 
 ### **Brass Switch**
-![Brass Switch](https://github.com/StarFluxie/Images-archive/assets/140427286/b182a7b2-0777-4393-8f2f-7e5f65ecdd64)
-
+![Brass Switch](https://github.com/StarFluxie/Images-archive/assets/140427286/b182a7b2-0777-4393-8f2f-7e5f65ecdd64)  
 Brass switch have all function of Andesite one and few more. 
+
 #### **Switching from the train**
-When u get pop up while driving u can 
+When u get brass switch pop up while driving u can switch it by choosing direction like in normal intersection without the switch and clicking jump button.
 
 ### **Buffer Stop**
