@@ -52,6 +52,7 @@ Brass switch have all function of Andesite one and few more.
 
 #### **Switching from the train**
 When u get brass switch pop up while driving u can switch it by choosing direction like in normal intersection without the switch and clicking jump button.
+
 https://github.com/StarFluxie/Images-archive/assets/140427286/789551f7-60f8-4966-ba91-1d2cafa1fc2b
 
 #### **Switching modes.**
