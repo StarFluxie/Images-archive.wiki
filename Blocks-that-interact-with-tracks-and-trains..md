@@ -75,7 +75,7 @@ Its a block that slows incoming trains to the stop. Commonly used at the end of 
 * You can dye its buffers by clicking it with a dye.
 * You can change its model by right clicking its front with a wrench (if u click the top of it, it will rotate)
 
-### Look on different tracks.
+### Appearance on different tracks.
 #### Narrow gauge track
 
 
