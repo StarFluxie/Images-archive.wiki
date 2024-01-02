@@ -25,8 +25,16 @@ You can lock the switch with powering it with redstone form underneath. In lock 
 
 ![Switch locking](https://github.com/StarFluxie/Images-archive/assets/140427286/d16fa232-d774-440e-a7ea-67d8dd32d53a)
 
-### **Brass Switch**
+### Switch indicator while driving train
+When you approach the switch while controlling the train u will get pop up. It tells u what kind of switch you are approaching and in what state its in.
 
+
+
+### **Brass Switch**
 ![Brass Switch](https://github.com/StarFluxie/Images-archive/assets/140427286/b182a7b2-0777-4393-8f2f-7e5f65ecdd64)
+
+Brass switch have all function of Andesite one and few more. 
+#### **Switching from the train**
+When u get pop up while driving u can 
 
 ### **Buffer Stop**
