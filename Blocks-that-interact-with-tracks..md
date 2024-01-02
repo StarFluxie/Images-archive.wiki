@@ -3,7 +3,7 @@ Block used for more realistic train infrastructure. Supports up to 3 track branc
 ### **Andesite Switch** 
 ![Andesite Switch](https://github.com/StarFluxie/Images-archive/assets/140427286/1f34cbac-beee-4c54-bb6f-847ed013da76)
 
-Andesite switch can be switch by hand, arrow or redstone.
+Andesite switch can be switched by hand, arrow or redstone.
 
 #### **Manual Switching**
 To switch it by hand right click it to change it in one direction and sneak + right click to change it in second direction.
