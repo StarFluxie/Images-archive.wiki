@@ -21,7 +21,9 @@ When switch get hit by the arrow it changes direction in cycle.
 https://github.com/StarFluxie/Images-archive/assets/140427286/b2dfe475-cda3-44ba-a91f-62d8498050e5
 
 #### **Locking the switch**
-You can lock the switch with powering it with redstone form underneath. Locked Swtich
+You can lock the switch with powering it with redstone form underneath. In lock state it will ignore any switching attempts.
+
+![Switch locking](https://github.com/StarFluxie/Images-archive/assets/140427286/d16fa232-d774-440e-a7ea-67d8dd32d53a)
 
 ### **Brass Switch**
 
