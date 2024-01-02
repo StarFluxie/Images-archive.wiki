@@ -24,11 +24,27 @@ https://github.com/StarFluxie/Images-archive/assets/140427286/b2dfe475-cda3-44ba
 You can lock the switch with powering it with redstone form underneath. In lock state it will ignore any switching attempts.
 
 ![Switch locking](https://github.com/StarFluxie/Images-archive/assets/140427286/d16fa232-d774-440e-a7ea-67d8dd32d53a)
+***
 
 ### Switch indicator while driving train
 When you approach the switch while controlling the train u will get pop up. It tells u what kind of switch you are approaching and in what state its in.
+![andesite switch indicator](https://github.com/StarFluxie/Images-archive/assets/140427286/9aee2a0b-f6a6-4919-9e13-0ae6c55835ab)
+![brass train switch indicator](https://github.com/StarFluxie/Images-archive/assets/140427286/b4ecabf3-9b13-4e95-8d59-05504b048cae)
+
+The current switch direction is underlined.   
+![brass switch arrows](https://github.com/StarFluxie/Images-archive/assets/140427286/67a52576-bb9c-4026-9dee-d593a51647c1)
+![andesite switch arrows](https://github.com/StarFluxie/Images-archive/assets/140427286/60754bc5-6dc6-40eb-acff-8fde571657ed)  
+Underline is red when your chosen direction is different than switches direction.  
+_(you can see it on the first image of the switch indicators section, chosen direction is straight but switch is directed right.)_
 
 
+If switch you are approaching is locked, lock symbol will be light up.  
+![andesite locked](https://github.com/StarFluxie/Images-archive/assets/140427286/792456be-26c5-41a7-9283-60551fc35cd4)
+![brass locked](https://github.com/StarFluxie/Images-archive/assets/140427286/b9eaa249-d09d-4eef-a07f-673dd40922fd)
+
+
+
+***
 
 ### **Brass Switch**
 ![Brass Switch](https://github.com/StarFluxie/Images-archive/assets/140427286/b182a7b2-0777-4393-8f2f-7e5f65ecdd64)
