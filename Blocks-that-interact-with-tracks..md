@@ -52,5 +52,19 @@ Brass switch have all function of Andesite one and few more.
 
 #### **Switching from the train**
 When u get brass switch pop up while driving u can switch it by choosing direction like in normal intersection without the switch and clicking jump button.
+https://github.com/StarFluxie/Images-archive/assets/140427286/789551f7-60f8-4966-ba91-1d2cafa1fc2b
+
+#### **Switching modes.**
+Brass switch have 2 switching modes that u can change while holding wrench.
+![Switching modes](https://github.com/StarFluxie/Images-archive/assets/140427286/fb1e7f84-2aae-4558-ade8-43972bf48474)
+
+In manual mode you can only change its direction by hand, redstone, arrows, and while driving the train.  
+![Manual mode](https://github.com/StarFluxie/Images-archive/assets/140427286/fdca444e-7601-4874-9dc5-14f6cfa7ea1c)
+
+In manual and scheduled trains mode, scheduled trains can switch it by them self.  
+![Manual and Scheduled Trains mode](https://github.com/StarFluxie/Images-archive/assets/140427286/7395a59b-b1df-4073-868c-739d8d400227)
+
+***
+
 
 ### **Buffer Stop**
