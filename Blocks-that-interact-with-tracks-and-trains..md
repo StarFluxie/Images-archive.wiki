@@ -1,6 +1,6 @@
 # **Track Switches**
 Block used for more realistic train infrastructure. Supports up to 3 track branches.
-### **Andesite Switch** 
+## **Andesite Switch** 
 ![Andesite Switch](https://github.com/StarFluxie/Images-archive/assets/140427286/1f34cbac-beee-4c54-bb6f-847ed013da76)
 
 Andesite switch can be switched by hand, arrow or redstone.
@@ -46,7 +46,7 @@ If switch you are approaching is locked, lock symbol will be light up.
 
 ***
 
-### **Brass Switch**
+## **Brass Switch**
 ![Brass Switch](https://github.com/StarFluxie/Images-archive/assets/140427286/b182a7b2-0777-4393-8f2f-7e5f65ecdd64)  
 Brass switch have all function of Andesite one and few more. 
 
