@@ -16,18 +16,18 @@ The switch changes its direction to the side that received the Redstone signal.
 https://github.com/StarFluxie/Images-archive/assets/140427286/4b07599c-bd99-4c90-9f4c-7fceaa73c635
 
 #### **Arrow Switching**
-When switch get hit by the arrow it changes direction in cycle.
+When a switch is hit by an arrow, it cycles through which direction it's set to.
 
 https://github.com/StarFluxie/Images-archive/assets/140427286/b2dfe475-cda3-44ba-a91f-62d8498050e5
 
 #### **Locking the switch**
-You can lock the switch with powering it with redstone form underneath. In lock state it will ignore any switching attempts.
+You can lock the switch with powering it with redstone form underneath. In lock state it will ignore any non-redstone switching attempts.
 
 ![Switch locking](https://github.com/StarFluxie/Images-archive/assets/140427286/d16fa232-d774-440e-a7ea-67d8dd32d53a)
 ***
 
 ### Switch indicator while driving train
-When you approach the switch while controlling the train u will get pop up. It tells u what kind of switch you are approaching and in what state its in.
+When you approach the switch while controlling the train you will get pop up. It tells you what kind of switch you are approaching and in what state its in.
 ![andesite switch indicator](https://github.com/StarFluxie/Images-archive/assets/140427286/9aee2a0b-f6a6-4919-9e13-0ae6c55835ab)
 ![brass train switch indicator](https://github.com/StarFluxie/Images-archive/assets/140427286/b4ecabf3-9b13-4e95-8d59-05504b048cae)
 
