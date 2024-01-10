@@ -1,6 +1,6 @@
 
 > [!CAUTION] <h1>
-> **1.6.0 Feature**
+> **This block is 1.6.0 Feature**
 
 Its a block that slows incoming trains to the stop. Commonly used at the end of the track.  
 # Customizing the appearance.
