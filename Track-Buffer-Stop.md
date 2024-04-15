@@ -6,7 +6,7 @@
 
 ## Recipe
 Any 3 Wooden Headstock + 2 Metal Girders + 2 Industrial Iron Blocks.
-![track buffer stop recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/ac333055-df73-41cb-b2e7-93ce7cc93157)
+![track buffer stop recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/8f5686af-174d-40c3-9a6d-a645f0252454)
 
 
 # Customizing the appearance.
