@@ -1,7 +1,7 @@
-#Buffers
+# Buffers
 
-###Small buffer
+### Small buffer
 
-###Big buffer
+### Big buffer
 
-#Headstocks
+# Headstocks
