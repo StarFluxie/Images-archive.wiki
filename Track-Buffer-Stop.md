@@ -35,9 +35,11 @@ Version with short base.
 ### Monorail Track
 Version with two buffers.
 ![monorail track buffer duo](https://github.com/StarFluxie/Images-archive/assets/140427286/ed371dc8-dc70-4cd7-bfca-3b1e02347a8e)
- 
+![monorail track buffer duo upsidedown](https://github.com/StarFluxie/Images-archive/assets/140427286/8922c465-15fa-4172-b4e0-0c8505a14e45)
+
 Version with one buffer.
-![monorail track buffer mono](https://github.com/StarFluxie/Images-archive/assets/140427286/02cdb39c-082c-4bb9-a565-1035a9e92acb)  
+![monorail track buffer mono](https://github.com/StarFluxie/Images-archive/assets/140427286/02cdb39c-082c-4bb9-a565-1035a9e92acb) 
+![monorail track buffer mono upsidedown](https://github.com/StarFluxie/Images-archive/assets/140427286/3858e562-9d82-4544-8986-33cd38194e4b) 
 
 Version with buffers on the sides of the track.
 ![monorail track buffer on sides](https://github.com/StarFluxie/Images-archive/assets/140427286/a7f56108-e232-4c6b-9616-64381ca63c82)
