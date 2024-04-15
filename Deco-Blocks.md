@@ -24,7 +24,7 @@ Can be dyed by clicking on it with a dye.
 
 ![Couplers recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/8ad5fcc3-3eab-4acc-9fcd-ad87f6de8dd9)
 
-To get the rest of the couplers hold **Open Cycle Menu button** (default left ALT) when holding **coupler block** and chose the coupler by left clicking it. Can be dyed by clicking on it with a dye.
+To get the rest of the couplers hold **Open Cycle Menu button** (default left ALT) while holding **coupler block** and chose the coupler by left clicking it. Can be dyed by clicking on it with a dye.
 
 
 # Headstocks
@@ -37,7 +37,7 @@ They can be placed with a board a bit higher or lower.
 
 ![wooden headstock recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/45a3b772-b7e7-457e-a021-cad5c94f273e)
 
-To get the rest of the wooden headstocks hold **Open Cycle Menu button** (default left ALT) when holding **wooden headstock** and chose the headstock by left clicking it. Can be dyed by clicking on it with a dye. Wooden board can be change by clicking on the headstock with a planks block.
+To get the rest of the wooden headstocks hold **Open Cycle Menu button** (default left ALT) while holding **wooden headstock** and chose the headstock by left clicking it. Can be dyed by clicking on it with a dye. Wooden board can be change by clicking on the headstock with a planks block.
 
 ![wooden headstocks](https://github.com/StarFluxie/Images-archive/assets/140427286/a5a3eb49-987f-4a45-a9c9-0fbb02958cfb)
 ***
@@ -47,7 +47,6 @@ To get the rest of the wooden headstocks hold **Open Cycle Menu button** (defaul
 
 ![copycat headstock recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/80419aa3-8a20-4929-a141-234343714cbd)
 
-To get the rest of the copycat headstocks hold **Open Cycle Menu button** (default left ALT) when holding **copycat headstock** and chose the headstock by left clicking it. Can be dyed by clicking on it with a dye.
+To get the rest of the copycat headstocks hold **Open Cycle Menu button** (default left ALT) while holding **copycat headstock** and chose the headstock by left clicking it. Can be dyed by clicking on it with a dye.
 
 ![copycat headstocks](https://github.com/StarFluxie/Images-archive/assets/140427286/424f1ecd-3eff-4575-8aec-7140b0d07bf8)
-
