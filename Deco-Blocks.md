@@ -1,20 +1,20 @@
-# Buffers
+## Buffers
 
-## Small Buffer
+### Small Buffer
 1x Industrial Iron Block + 1x Shaft + 1x Iron Sheet
 
 ![small buffer recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/fb8c9e51-c812-4d17-9624-231d6ee29cea)
 
 Can be dyed by clicking on it with a dye.
 
-## Big Buffer
+### Big Buffer
 1x Industrial Iron Block + 1x Small Buffer + 1x Iron Sheet
 
 ![big buffer recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/a67b9499-3f74-45b0-b3af-25c259d2793b)
 
 Can be dyed by clicking on it with a dye.
 
-## Couplers
+### Couplers
 4x Iron Sheet + 1x Industrial Iron Block + 1x Shaft + 1x Iron Nugget
 
 
@@ -22,11 +22,11 @@ Can be dyed by clicking on it with a dye.
 
 To get the rest of the couplers hold **Open Cycle Menu button** (default left ALT) when holding **coupler block** and chose the coupler by left clicking it. Can be dyed by clicking on it with a dye.
 
-# Headstocks
+## Headstocks
 They can be placed with a board a bit higher or lower.
 ![top and bottom headstock](https://github.com/StarFluxie/Images-archive/assets/140427286/b83beb33-d9b5-4eee-b6a9-dfd11ddf70b4)
 
-## Wooden Headstocks
+### Wooden Headstocks
 1x Any Coupler + 3x Any Wooden Slab
 
 ![wooden headstock recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/45a3b772-b7e7-457e-a021-cad5c94f273e)
@@ -35,7 +35,7 @@ To get the rest of the wooden headstocks hold **Open Cycle Menu button** (defaul
 
 ![wooden headstocks](https://github.com/StarFluxie/Images-archive/assets/140427286/a5a3eb49-987f-4a45-a9c9-0fbb02958cfb)
 
-## Copycat Headstocks
+### Copycat Headstocks
 1x Any Coupler + 3x Copycat Panel
 
 ![copycat headstock recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/80419aa3-8a20-4929-a141-234343714cbd)
