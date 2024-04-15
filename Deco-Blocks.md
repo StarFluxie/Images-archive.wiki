@@ -8,6 +8,7 @@
 
 ## Couplers
 ![Couplers recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/8ad5fcc3-3eab-4acc-9fcd-ad87f6de8dd9)
+To get the rest of the couplers hold **Open Cycle Menu button** (default left ALT) when holding **coupler block** and chose the coupler by left clicking it.
 
 # Headstocks
 ## Wooden Headstocks
