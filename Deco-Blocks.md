@@ -2,10 +2,12 @@
 
 ## Small buffer
 ![small buffer recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/fb8c9e51-c812-4d17-9624-231d6ee29cea)
+
 Can be dyed by clicking on it with a dye.
 
 ## Big buffer
 ![big buffer recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/a67b9499-3f74-45b0-b3af-25c259d2793b)
+
 Can be dyed by clicking on it with a dye.
 
 ## Couplers
