@@ -5,7 +5,7 @@
  Its a block that slows incoming trains to the stop. Commonly used at the end of the track.  
 
 ## Recipe
-Any 3 Wooden Headstock + 2 Metal Girders + 2 Industrial Iron Blocks.
+Any 3 Wooden Headstock + 3 Metal Girders + 2 Industrial Iron Blocks.
 ![track buffer stop recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/8f5686af-174d-40c3-9a6d-a645f0252454)
 
 
