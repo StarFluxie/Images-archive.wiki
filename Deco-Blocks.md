@@ -14,6 +14,7 @@ Can be dyed by clicking on it with a dye.
 
 ## Couplers
 4x Iron Sheet + 1x Industrial Iron Block + 1x Shaft + 1x Iron Nugget
+
 ![Couplers recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/8ad5fcc3-3eab-4acc-9fcd-ad87f6de8dd9)
 
 To get the rest of the couplers hold **Open Cycle Menu button** (default left ALT) when holding **coupler block** and chose the coupler by left clicking it. Can be dyed by clicking on it with a dye.
@@ -22,6 +23,7 @@ To get the rest of the couplers hold **Open Cycle Menu button** (default left AL
 
 ## Wooden Headstocks
 1x Any Coupler + 3x Any Wooden Slab
+
 ![wooden headstock recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/45a3b772-b7e7-457e-a021-cad5c94f273e)
 
 To get the rest of the wooden headstocks hold **Open Cycle Menu button** (default left ALT) when holding **wooden headstock** and chose the headstock by left clicking it. Can be dyed by clicking on it with a dye. Wooden board can be change by clicking on the headstock with a planks block.
