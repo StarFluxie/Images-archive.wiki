@@ -23,6 +23,7 @@ Can be dyed by clicking on it with a dye.
 To get the rest of the couplers hold **Open Cycle Menu button** (default left ALT) when holding **coupler block** and chose the coupler by left clicking it. Can be dyed by clicking on it with a dye.
 
 # Headstocks
+![top and bottom headstock](https://github.com/StarFluxie/Images-archive/assets/140427286/b83beb33-d9b5-4eee-b6a9-dfd11ddf70b4)
 
 ## Wooden Headstocks
 1x Any Coupler + 3x Any Wooden Slab
@@ -31,10 +32,14 @@ To get the rest of the couplers hold **Open Cycle Menu button** (default left AL
 
 To get the rest of the wooden headstocks hold **Open Cycle Menu button** (default left ALT) when holding **wooden headstock** and chose the headstock by left clicking it. Can be dyed by clicking on it with a dye. Wooden board can be change by clicking on the headstock with a planks block.
 
+![wooden headstocks](https://github.com/StarFluxie/Images-archive/assets/140427286/a5a3eb49-987f-4a45-a9c9-0fbb02958cfb)
+
 ## Copycat Headstocks
 1x Any Coupler + 3x Copycat Panel
 
 ![copycat headstock recipe](https://github.com/StarFluxie/Images-archive/assets/140427286/80419aa3-8a20-4929-a141-234343714cbd)
 
 To get the rest of the copycat headstocks hold **Open Cycle Menu button** (default left ALT) when holding **copycat headstock** and chose the headstock by left clicking it. Can be dyed by clicking on it with a dye.
+
+![copycat headstocks](https://github.com/StarFluxie/Images-archive/assets/140427286/424f1ecd-3eff-4575-8aec-7140b0d07bf8)
 
