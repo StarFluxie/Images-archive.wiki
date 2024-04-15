@@ -1,4 +1,4 @@
-## Buffers
+# Buffers
 
 ### Small Buffer
 1x Industrial Iron Block + 1x Shaft + 1x Iron Sheet
@@ -27,9 +27,10 @@ Can be dyed by clicking on it with a dye.
 To get the rest of the couplers hold **Open Cycle Menu button** (default left ALT) when holding **coupler block** and chose the coupler by left clicking it. Can be dyed by clicking on it with a dye.
 
 
-## Headstocks
+# Headstocks
 They can be placed with a board a bit higher or lower.
 ![top and bottom headstock](https://github.com/StarFluxie/Images-archive/assets/140427286/b83beb33-d9b5-4eee-b6a9-dfd11ddf70b4)
+***
 
 ### Wooden Headstocks
 1x Any Coupler + 3x Any Wooden Slab
